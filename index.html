@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio de AMOUSSOUHOUI JEREMIE - Développeur Web Fullstack spécialisé en Django, React et développement sur mesure."
+    />
+    <title>Portfolio - AMOUSSOUHOUI JEREMIE | Développeur Web Fullstack</title>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link href="css/t3.css" rel="stylesheet" />
+
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-custom navbar-dark fixed-top">
+      <div class="container">
+        <a class="navbar-brand text-warning" href="#home">
+          <i class="fas fa-code me-2"></i>
+          JÉRÉMIE C. AMOUSSOUHOUI
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" href="#home">Accueil</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">À propos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#services">Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#competences">Compétences</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#experience">Expérience</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projets">Projets</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#testimonials">Témoignages</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="container">
+        <div class="hero-content text-center">
+          <h1 class="display-4 fw-bold mb-3">AMOUSSOUHOUI JÉRÉMIE CÉDRIC</h1>
+          <h2 class="display-6 text-warning mb-4">DÉVELOPPEUR WEB FULLSTACK</h2>
+          <p class="lead mb-5">
+            Spécialisé en Django, React et développement d'applications web sur
+            mesure
+          </p>
+          <div class="d-flex justify-content-center gap-3 flex-wrap">
+            <a href="#contact" class="btn btn-warning btn-lg">
+              <i class="fas fa-envelope me-2"></i>Me contacter
+            </a>
+            <a href="#projets" class="btn btn-outline-warning btn-lg">
+              <i class="fas fa-eye me-2"></i>Voir mes projets
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+      <div class="container">
+        <div class="section-title text-center">
+          <h3 class="display-6 fw-bold">À PROPOS</h3>
+          <div class="d-flex justify-content-center">
+            <div class="vertical-effect"></div>
+          </div>
+        </div>
+        <div class="row align-items-center">
+          <div class="col-lg-6 mb-4">
+            <!-- <img
+              src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+              class="img-fluid rounded-3 shadow-lg"
+              alt="AMOUSSOUHOUI JÉRÉMIE CÉDRIC - Développeur Web"
+              loading="lazy"
+            /> -->
+            <img
+              src="css/img/me1.png"
+              alt="AMOUSSOUHOUI JÉRÉMIE CÉDRIC - Développeur Web"
+              class="img-fluid rounded-3 shadow-lg"
+              loading="lazy"
+            />
+          </div>
+          <div class="col-lg-6">
+            <h4 class="text-warning fw-bold mb-3">
+              DÉVELOPPEUR WEB PROFESSIONNEL
+            </h4>
+            <p class="lead mb-4">
+              Passionné par le développement web depuis plus de 5 ans, je crée
+              des solutions digitales innovantes et performantes pour mes
+              clients.
+            </p>
+            <p class="mb-4">
+              Basé à Cotonou, Bénin, je travaille avec des clients locaux et
+              internationaux pour développer des applications web complètes, des
+              sites vitrines modernes et des solutions e-commerce optimisées.
+            </p>
+            <div class="row mb-4">
+              <div class="col-sm-6">
+                <ul class="list-unstyled">
+                  <li>
+                    <i class="fas fa-check text-warning me-2"></i>Applications
+                    Web Fullstack
+                  </li>
+                  <li>
+                    <i class="fas fa-check text-warning me-2"></i>APIs REST
+                    robustes
+                  </li>
+                  <li>
+                    <i class="fas fa-check text-warning me-2"></i>Bases de
+                    données optimisées
+                  </li>
+                </ul>
+              </div>
+              <div class="col-sm-6">
+                <ul class="list-unstyled">
+                  <li>
+                    <i class="fas fa-check text-warning me-2"></i>Design
+                    responsive
+                  </li>
+                  <li>
+                    <i class="fas fa-check text-warning me-2"></i>Optimisation
+                    SEO
+                  </li>
+                  <li>
+                    <i class="fas fa-check text-warning me-2"></i>Déploiement
+                    Cloud
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <a
+              id="download-cv"
+              class="btn btn-warning btn-lg"
+              href="files/cvjeremie.pdf"
+              download
+              aria-label="Télécharger le CV"
+            >
+              <i class="fas fa-download me-2"></i>Télécharger mon CV
+            </a>
+            <small id="cv-note" class="d-block mt-2 text-muted"></small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="bg-dark">
+      <div class="container">
+        <div class="section-title text-center">
+          <h3 class="display-6 fw-bold">MES SERVICES</h3>
+          <div class="d-flex justify-content-center">
+            <div class="vertical-effect"></div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-4 mb-4">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="fas fa-laptop-code"></i>
+              </div>
+              <h5 class="text-warning mb-3">CRÉATION DE SITES WEB</h5>
+              <p>
+                Développement de sites vitrines et e-commerce modernes,
+                responsive et optimisés pour le référencement naturel (SEO).
+              </p>
+              <ul class="list-unstyled text-start">
+                <li>
+                  <i class="fas fa-arrow-right text-warning me-2"></i>Design
+                  moderne et attractif
+                </li>
+                <li>
+                  <i class="fas fa-arrow-right text-warning me-2"></i
+                  >Optimisation mobile-first
+                </li>
+                <li>
+                  <i class="fas fa-arrow-right text-warning me-2"></i
+                  >Performance optimisée
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-4 mb-4">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="fas fa-cogs"></i>
+              </div>
+              <h5 class="text-warning mb-3">DÉVELOPPEMENT SUR MESURE</h5>
+              <p>
+                Applications web fullstack adaptées à vos besoins spécifiques,
+                développées avec les dernières technologies du marché.
+              </p>
+              <ul class="list-unstyled text-start">
+                <li>
+                  <i class="fas fa-arrow-right text-warning me-2"></i>Django +
+                  React
+                </li>
+                <li>
+                  <i class="fas fa-arrow-right text-warning me-2"></i>APIs REST
+                  sécurisées
+                </li>
+                <li>
+                  <i class="fas fa-arrow-right text-warning me-2"></i
+                  >Architecture scalable
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-4 mb-4">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="fas fa-paint-brush"></i>
+              </div>
+              <h5 class="text-warning mb-3">IDENTITÉ VISUELLE</h5>
+              <p>
+                Création de logos, chartes graphiques et supports marketing pour
+                renforcer votre image de marque et votre présence digitale.
+              </p>
+              <ul class="list-unstyled text-start">
+                <li>
+                  <i class="fas fa-arrow-right text-warning me-2"></i>Design de
+                  logos uniques
+                </li>
+                <li>
+                  <i class="fas fa-arrow-right text-warning me-2"></i>Charte
+                  graphique complète
+                </li>
+                <li>
+                  <i class="fas fa-arrow-right text-warning me-2"></i>Conception
+                  d'affiche
+                </li>
+                <li>
+                  <i class="fas fa-arrow-right text-warning me-2"></i>Supports
+                  marketing
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Compétences Section -->
+    <section id="competences">
+      <div class="container">
+        <div class="section-title text-center">
+          <h3 class="display-6 fw-bold">COMPÉTENCES TECHNIQUES</h3>
+          <div class="d-flex justify-content-center">
+            <div class="vertical-effect"></div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-6 mb-4">
+            <div class="skill-card">
+              <h5 class="text-warning mb-4">
+                <i class="fab fa-html5 me-2"></i>Frontend Development
+              </h5>
+              <div class="mb-4">
+                <div class="d-flex justify-content-between mb-2">
+                  <span>HTML5/CSS3</span>
+                  <span class="text-warning">95%</span>
+                </div>
+                <div class="progress">
+                  <div class="progress-bar" style="width: 95%"></div>
+                </div>
+              </div>
+              <div class="mb-4">
+                <div class="d-flex justify-content-between mb-2">
+                  <span>JavaScript </span>
+                  <span class="text-warning">90%</span>
+                </div>
+                <div class="progress">
+                  <div class="progress-bar" style="width: 90%"></div>
+                </div>
+              </div>
+              <div class="mb-4">
+                <div class="d-flex justify-content-between mb-2">
+                  <span>React.js</span>
+                  <span class="text-warning">85%</span>
+                </div>
+                <div class="progress">
+                  <div class="progress-bar" style="width: 85%"></div>
+                </div>
+              </div>
+              <div class="mb-4">
+                <div class="d-flex justify-content-between mb-2">
+                  <span>Bootstrap/Tailwind</span>
+                  <span class="text-warning">90%</span>
+                </div>
+                <div class="progress">
+                  <div class="progress-bar" style="width: 90%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 mb-4">
+            <div class="skill-card">
+              <h5 class="text-warning mb-4">
+                <i class="fas fa-server me-2"></i>Backend Development
+              </h5>
+              <div class="mb-4">
+                <div class="d-flex justify-content-between mb-2">
+                  <span>Python</span>
+                  <span class="text-warning">95%</span>
+                </div>
+                <div class="progress">
+                  <div class="progress-bar" style="width: 95%"></div>
+                </div>
+              </div>
+              <div class="mb-4">
+                <div class="d-flex justify-content-between mb-2">
+                  <span>Django/DRF</span>
+                  <span class="text-warning">90%</span>
+                </div>
+                <div class="progress">
+                  <div class="progress-bar" style="width: 90%"></div>
+                </div>
+              </div>
+              <div class="mb-4">
+                <div class="d-flex justify-content-between mb-2">
+                  <span>PostgreSQL/MySQL</span>
+                  <span class="text-warning">85%</span>
+                </div>
+                <div class="progress">
+                  <div class="progress-bar" style="width: 85%"></div>
+                </div>
+              </div>
+              <div class="mb-4">
+                <div class="d-flex justify-content-between mb-2">
+                  <span>Docker/AWS</span>
+                  <span class="text-warning">75%</span>
+                </div>
+                <div class="progress">
+                  <div class="progress-bar" style="width: 75%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Expérience Section -->
+    <section id="experience" class="bg-dark">
+      <div class="container">
+        <div class="section-title text-center">
+          <h3 class="display-6 fw-bold">PARCOURS PROFESSIONNEL</h3>
+          <div class="d-flex justify-content-center">
+            <div class="vertical-effect"></div>
+          </div>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <h5 class="text-warning">Développeur Web Fullstack</h5>
+            <p class="text-muted mb-2">
+              <i class="fas fa-calendar me-2"></i>2022 - Présent | Freelance
+            </p>
+            <p>
+              Développement d'applications web complètes pour des clients
+              variés. Création d'APIs REST sécurisées, intégration de systèmes
+              de paiement et déploiement sur serveurs cloud.
+            </p>
+          </div>
+          <div class="timeline-item">
+            <h5 class="text-warning">Développeur Frontend</h5>
+            <p class="text-muted mb-2">
+              <i class="fas fa-calendar me-2"></i>2023 - 2025 | TechCorp / H-kim
+            </p>
+            <p>
+              Développement d'interfaces utilisateur modernes avec React et
+              Vue.js. Collaboration avec les équipes UX/UI pour créer des
+              expériences utilisateur optimales et responsives.
+            </p>
+          </div>
+          <div class="timeline-item">
+            <h5 class="text-warning">Développeur Junior</h5>
+            <p class="text-muted mb-2">
+              <i class="fas fa-calendar me-2"></i>2021 - 2023 | StartupLab
+            </p>
+            <p>
+              Première expérience professionnelle en développement web.
+              Apprentissage des bonnes pratiques, des langages de base et
+              participation à des projets innovants dans un environnement
+              dynamique.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projets Section -->
+    <section id="projets">
+      <div class="container">
+        <h4 class="text-center mb-3">PROJETS</h4>
+        <div class="d-flex justify-content-center">
+          <div class="vertical-effect mb-5"></div>
+        </div>
+
+        <!-- Filtres -->
+        <div class="text-center mb-4">
+          <button class="btn btn-filter active" data-filter="all">TOUS</button>
+          <button class="btn btn-filter" data-filter="fullstack">
+            FULLSTACK
+          </button>
+          <button class="btn btn-filter" data-filter="frontend">
+            FRONTEND
+          </button>
+          <button class="btn btn-filter" data-filter="backend">BACKEND</button>
+        </div>
+
+        <!-- Projets Grid -->
+        <div class="row" id="projectsGrid">
+          <div class="col-md-4 project-item" data-category="fullstack">
+            <div class="project-card">
+              <img
+                src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="E-commerce"
+              />
+              <div class="p-3">
+                <h6 class="text-warning">E-commerce Platform</h6>
+                <p class="small">
+                  Plateforme de vente en ligne complète avec gestion des
+                  produits et paiements.
+                </p>
+                <div class="mb-2">
+                  <span class="tech-badge">Django</span>
+                  <span class="tech-badge">React</span>
+                  <span class="tech-badge">PostgreSQL</span>
+                </div>
+                <a href="#" class="btn btn-warning btn-sm">Voir le projet</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 project-item" data-category="backend">
+            <div class="project-card">
+              <img
+                <img
+                src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=800&q=80"
+                alt="Consultation médicale"
+              />
+
+              <div class="p-3">
+                <h6 class="text-warning">AI4CKD - Gestion Médicale</h6>
+                <p class="small">
+                  APP de Gestion de malade réneau avec authentification des
+                  medecin.
+                </p>
+                <div class="mb-2">
+                  <span class="tech-badge">Django REST</span>
+                  <span class="tech-badge">JWT</span>
+                  <span class="tech-badge">Gthub</span>
+                </div>
+                <a
+                  href="https://github.com/hardivile/HC4ckd"
+                  class="btn btn-warning btn-sm"
+                  >Voir le projet</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 project-item" data-category="frontend">
+            <div class="project-card">
+              <img
+                src="https://images.unsplash.com/photo-1505686994434-e3cc5abf1330?w=800&q=80"
+                alt="Cinéma pop-corn"
+              />
+
+              <div class="p-3">
+                <h6 class="text-warning">Site Vitrine</h6>
+                <p class="small">
+                  Site web de divertissement moderne et responsive avec
+                  optimisation SEO.
+                </p>
+                <div class="mb-2">
+                  <span class="tech-badge">React</span>
+                  <span class="tech-badge">Chart.js</span>
+                  <span class="tech-badge">Bootstrap</span>
+                </div>
+                <a
+                  href="https://github.com/hardivile/disney"
+                  class="btn btn-warning btn-sm"
+                  >Voir le projet</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Témoignages Section -->
+    <section id="testimonials" class="py-5">
+      <div class="container">
+        <div class="section-title text-center">
+          <h3 class="display-6 fw-bold">TÉMOIGNAGES</h3>
+          <div class="d-flex justify-content-center">
+            <div class="vertical-effect"></div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-md-4 mb-4">
+            <div class="card shadow-sm h-100">
+              <div class="card-body">
+                <p class="mb-3 text-dark">
+                  « Jérémie a développé notre plateforme e-commerce avec
+                  professionnalisme et une grande réactivité. Je recommande
+                  vivement ! »
+                </p>
+                <h6 class="text-warning mb-0">
+                  — Sarah K., Directrice Marketing
+                </h6>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <div class="card shadow-sm h-100">
+              <div class="card-body">
+                <p class="mb-3 text-dark">
+                  « Une collaboration fluide, un design soigné et un résultat à
+                  la hauteur de nos attentes. Merci ! »
+                </p>
+                <h6 class="text-warning mb-0">— Alain D., Entrepreneur</h6>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <div class="card shadow-sm h-100">
+              <div class="card-body">
+                <p class="mb-3 text-dark">
+                  « Jérémie maîtrise parfaitement Django et React. Il a su nous
+                  proposer des solutions performantes et adaptées. »
+                </p>
+                <h6 class="text-warning mb-0">— Marie T., Responsable IT</h6>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5 bg-dark text-white">
+      <div class="container">
+        <div class="section-title text-center">
+          <h3 class="display-6 fw-bold">ME CONTACTER</h3>
+          <div class="d-flex justify-content-center">
+            <div class="vertical-effect"></div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-md-6 mb-4">
+            <h5 class="text-warning">Informations</h5>
+            <p><i class="fas fa-map-marker-alt me-2"></i> Cotonou, Bénin</p>
+            <p><i class="fas fa-envelope me-2"></i> hardivile@gmail.com</p>
+            <p><i class="fas fa-phone me-2"></i> +229 01 62 17 90 16</p>
+            <div class="mt-3">
+              <a href="https://github.com/hardivile" class="text-warning me-3"
+                ><i class="fab fa-github fa-lg"></i
+              ></a>
+              <a
+                href="https://linkedin.com/in/jérémie-cédric-amoussouhoui"
+                class="text-warning me-3"
+                ><i class="fab fa-linkedin fa-lg"></i
+              ></a>
+              <a href="#" class="text-warning"
+                ><i class="fab fa-twitter fa-lg"></i
+              ></a>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <form id="contact-form" action="#" method="POST">
+              <div class="mb-3">
+                <label for="name" class="form-label">Nom & Prénoms</label>
+                <input
+                  type="text"
+                  class="form-control"
+                  id="name"
+                  name="user_name"
+                  required
+                />
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Adresse e-mail</label>
+                <input
+                  type="email"
+                  class="form-control"
+                  id="email"
+                  name="user_email"
+                  required
+                />
+              </div>
+              <div class="mb-3">
+                <label for="message" class="form-label">Message</label>
+                <textarea
+                  class="form-control"
+                  id="message"
+                  name="message"
+                  rows="4"
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-warning">
+                <i class="fas fa-paper-plane me-2"></i>Envoyer
+              </button>
+              <!-- Zone d'affichage du statut -->
+              <div id="contact-status" class="mt-2"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script>
+      // Système de filtrage des projets
+      document.addEventListener("DOMContentLoaded", function () {
+        const filterButtons = document.querySelectorAll(".btn-filter");
+        const projectItems = document.querySelectorAll(".project-item");
+
+        filterButtons.forEach((button) => {
+          button.addEventListener("click", function () {
+            // Retirer la classe active de tous les boutons
+            filterButtons.forEach((btn) => btn.classList.remove("active"));
+            // Ajouter la classe active au bouton cliqué
+            this.classList.add("active");
+
+            const filter = this.getAttribute("data-filter");
+
+            projectItems.forEach((item) => {
+              if (
+                filter === "all" ||
+                item.getAttribute("data-category") === filter
+              ) {
+                item.style.display = "block";
+              } else {
+                item.style.display = "none";
+              }
+            });
+          });
+        });
+      });
+
+      // Navigation smooth scroll
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute("href"));
+          if (target) {
+            target.scrollIntoView({
+              behavior: "smooth",
+              block: "start",
+            });
+          }
+        });
+      });
+    </script>
+    <!-- test our emailjs -->
+
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+    <script>
+      (function () {
+        emailjs.init("JqpsYD7Gkc63ocF6B"); // ta clé publique EmailJS
+      })();
+
+      document
+        .getElementById("contact-form")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          const statusDiv = document.getElementById("contact-status");
+          statusDiv.textContent = "Envoi en cours...";
+          statusDiv.className = "text-muted mt-2";
+
+          emailjs.sendForm("service_0j5vvdh", "template_x2cq9s9", this).then(
+            function () {
+              statusDiv.textContent = "✅ Message envoyé avec succès !";
+              statusDiv.className = "text-success mt-2";
+              document.getElementById("contact-form").reset();
+            },
+            function (error) {
+              statusDiv.textContent =
+                "❌ Une erreur est survenue. Vérifiez vos identifiants.";
+              statusDiv.className = "text-danger mt-2";
+              console.error("Erreur EmailJS :", error);
+            }
+          );
+        });
+    </script>
+    <script>
+      // Vérifie la présence du fichier CV et met à jour le lien de téléchargement
+      (function () {
+        const cvLink = document.getElementById("download-cv");
+        const cvNote = document.getElementById("cv-note");
+        if (!cvLink || !cvNote) return;
+
+        const pdfPath = cvLink.getAttribute("href");
+
+        // Définit un nom de téléchargement par défaut si l'attribut n'est pas fourni
+        if (!cvLink.getAttribute("download")) {
+          cvLink.setAttribute("download", "cvjeremie.pdf");
+        }
+
+        // Masquer la note par défaut ; on l'affichera seulement si nécessaire
+        cvNote.style.display = "none";
+
+        // Gestion du clic : on essaie de fetcher le PDF et de forcer le téléchargement via blob.
+        // Si fetch échoue (CORS, file://, réseau), on retombe sur window.location (fallback).
+        cvLink.addEventListener("click", function (e) {
+          if (cvLink.classList.contains("disabled")) {
+            e.preventDefault();
+            return;
+          }
+
+          e.preventDefault();
+
+          fetch(pdfPath)
+            .then(function (resp) {
+              if (!resp.ok) throw new Error("Ressource non trouvée");
+              return resp.blob();
+            })
+            .then(function (blob) {
+              const url = URL.createObjectURL(blob);
+              const a = document.createElement("a");
+              a.style.display = "none";
+              a.href = url;
+              a.download = cvLink.getAttribute("download") || "cv.pdf";
+              document.body.appendChild(a);
+              a.click();
+              a.remove();
+              // libérer l'URL
+              setTimeout(function () {
+                URL.revokeObjectURL(url);
+              }, 1000);
+            })
+            .catch(function () {
+              // Fallback : naviguer vers le href (ouvre le PDF dans l'onglet ou déclenche le téléchargement selon le navigateur)
+              window.location.href = pdfPath;
+            });
+        });
+
+        // Affichage d'état (HEAD) — utile en environnement serveur; peut échouer en local (file://)
+        fetch(pdfPath, { method: "HEAD" })
+          .then(function (r) {
+            if (r.ok) {
+              cvNote.textContent = "Prêt — cliquez pour télécharger";
+              cvNote.className = "text-success";
+              cvNote.style.display = "block";
+            } else {
+              cvNote.textContent =
+                "CV introuvable — placez files/cvjeremie.pdf dans le dossier files/.";
+              cvNote.className = "text-danger";
+              cvNote.style.display = "block";
+              cvLink.classList.add("disabled");
+              cvLink.setAttribute("aria-disabled", "true");
+            }
+          })
+          .catch(function () {
+            // Si on est en local (file://), on ne veut pas afficher de message à côté du bouton
+            if (window.location.protocol === "file:") {
+              cvNote.style.display = "none";
+              return;
+            }
+
+            // En cas d'erreur réseau/CORS sur serveur distant, afficher une note discrète
+            cvNote.textContent =
+              "Vérification indisponible — cliquez pour télécharger si le fichier est présent.";
+            cvNote.className = "text-muted";
+            cvNote.style.display = "block";
+          });
+      })();
+    </script>
+  </body>
+</html>
